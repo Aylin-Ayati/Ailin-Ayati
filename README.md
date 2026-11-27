@@ -1,5 +1,5 @@
 # Aylin-Ayati
-# Hi, I'm Aylin Ayati 
+## Hi, I'm Aylin Ayati 
 
 Industrial Engineering student at **Sharif University of Technology** (Minor in Economics), interested in **data-driven operations research** and **healthcare operations & analytics**.
 
